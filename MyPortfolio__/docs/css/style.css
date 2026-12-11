@@ -1,0 +1,226 @@
+
+/* =========================
+   基本設定
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1020;
+    color: white;
+    font-family: Arial, "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #11182b;
+    border-bottom: 1px solid #26324a;
+}
+
+    header h1 {
+        font-size: 24px;
+        letter-spacing: 3px;
+        color: #55aaff;
+    }
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+        nav a:hover {
+            color: #55aaff;
+        }
+
+/* =========================
+   メインビジュアル
+========================= */
+
+.hero {
+    min-height: 650px;
+    padding: 120px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(circle at 80% 30%, #183b69 0%, transparent 35%), linear-gradient(135deg, #0b1020, #111c35);
+}
+
+.hero-subtitle {
+    color: #55aaff;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: clamp(55px, 9vw, 110px);
+    line-height: 1.05;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: #bdc9dc;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 35px;
+    background: #1685ed;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+    .hero-button:hover {
+        background: #55aaff;
+        transform: translateY(-3px);
+    }
+
+/* =========================
+   共通セクション
+========================= */
+
+.section {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+    .section h2 {
+        font-size: 38px;
+        color: #55aaff;
+        margin-bottom: 40px;
+        letter-spacing: 4px;
+    }
+
+    .section p {
+        color: #bdc9dc;
+    }
+
+/* =========================
+   スキル
+========================= */
+
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 30px 15px;
+    background: #17243b;
+    border: 1px solid #29466a;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+    .skill-card:hover {
+        transform: translateY(-5px);
+        border-color: #55aaff;
+    }
+
+/* =========================
+   制作物
+========================= */
+
+.work-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.work-card {
+    padding: 35px 20px;
+    min-height: 190px;
+    background: #17243b;
+    border: 1px solid #29466a;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+    .work-card:hover {
+        transform: translateY(-5px);
+        border-color: #55aaff;
+    }
+
+    .work-card h3 {
+        color: #55aaff;
+        margin-bottom: 15px;
+    }
+
+    .work-card p {
+        font-size: 14px;
+    }
+
+/* =========================
+   フッター
+========================= */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #11182b;
+    border-top: 1px solid #26324a;
+    color: #8796ae;
+}
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 80px 7%;
+    }
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .skill-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .work-list {
+        grid-template-columns: 1fr;
+    }
+}
