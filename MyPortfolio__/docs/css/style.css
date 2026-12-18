@@ -1,7 +1,7 @@
 ﻿
-/* =========================
+/* ========================================
    基本設定
-========================= */
+======================================== */
 
 * {
     margin: 0;
@@ -14,320 +14,258 @@ html {
 }
 
 body {
-    background: #08080d;
-    color: #ffffff;
-    font-family: Arial, "Noto Sans JP", sans-serif;
-    line-height: 1.7;
+    font-family: "Segoe UI", "Meiryo", sans-serif;
+    background: #FFF9FC;
+    color: #51485C;
+    line-height: 1.8;
 }
 
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-/* =========================
+/* ========================================
    ヘッダー
-========================= */
+======================================== */
 
 header {
+    width: 100%;
+    padding: 22px 8%;
+    background: rgba(255, 255, 255, 0.9);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
-    background: #101016;
-    border-bottom: 1px solid #292936;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #FCE1EF;
+    backdrop-filter: blur(10px);
 }
 
     header h1 {
-        font-size: 24px;
-        letter-spacing: 3px;
-        color: #ffffff;
+        font-size: 22px;
+        color: #D98DB5;
+        letter-spacing: 2px;
     }
-
-        header h1::first-letter {
-            color: #ff4fd8;
-        }
 
 nav {
     display: flex;
-    gap: 30px;
+    gap: 25px;
 }
 
     nav a {
-        color: #b7b7c8;
-        font-size: 14px;
+        text-decoration: none;
+        color: #81738E;
         font-weight: bold;
         transition: 0.3s;
     }
 
         nav a:hover {
-            color: #ff4fd8;
+            color: #E99BC4;
         }
 
-/* =========================
+/* ========================================
    メインビジュアル
-========================= */
+======================================== */
 
 .hero {
-    min-height: 680px;
+    min-height: 620px;
     padding: 120px 10%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    position: relative;
-    overflow: hidden;
-    background: radial-gradient(circle at 80% 30%, #352052 0%, transparent 35%), radial-gradient(circle at 15% 90%, #102c42 0%, transparent 35%), #08080d;
+    background: radial-gradient(circle at 85% 20%, #E5F7FF 0, transparent 28%), radial-gradient(circle at 15% 80%, #FFE5F1 0, transparent 30%), linear-gradient(135deg, #FFF9FC, #F5F0FF);
 }
 
-    .hero::after {
-        content: "★";
-        position: absolute;
-        right: 12%;
-        top: 15%;
-        font-size: 200px;
-        color: #ff4fd8;
-        opacity: 0.08;
-        transform: rotate(15deg);
-    }
-
 .hero-subtitle {
-    color: #00e5ff;
-    letter-spacing: 5px;
-    font-size: 14px;
+    color: #D98DB5;
     font-weight: bold;
+    letter-spacing: 4px;
     margin-bottom: 20px;
 }
 
 .hero h2 {
     font-size: clamp(55px, 9vw, 110px);
-    line-height: 1.05;
-    letter-spacing: 5px;
-    margin-bottom: 25px;
-    font-weight: 900;
-    text-shadow: 5px 5px 0 rgba(255, 79, 216, 0.15);
+    line-height: 0.95;
+    color: #8F7BB5;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
 }
 
-    .hero h2::first-line {
-        color: #ffffff;
-    }
-
-.hero p {
-    color: #b7b7c8;
+.hero > p:not(.hero-subtitle) {
+    font-size: 18px;
+    margin-bottom: 30px;
 }
 
 .hero-button {
     display: inline-block;
-    margin-top: 35px;
-    padding: 15px 38px;
-    background: #ff4fd8;
-    color: #08080d;
+    padding: 14px 35px;
+    background: #ECA8CB;
+    color: white;
+    text-decoration: none;
     font-weight: bold;
-    border: 2px solid #ff4fd8;
-    border-radius: 5px;
+    border-radius: 50px;
+    box-shadow: 0 6px 15px #ECA8CB55;
     transition: 0.3s;
-    box-shadow: 0 0 20px rgba(255, 79, 216, 0.25);
 }
 
     .hero-button:hover {
-        background: transparent;
-        color: #ff4fd8;
-        transform: translateY(-5px);
-        box-shadow: 0 0 30px rgba(255, 79, 216, 0.4);
+        background: #B9A4E5;
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px #B9A4E555;
     }
 
-/* =========================
+/* ========================================
    共通セクション
-========================= */
+======================================== */
 
 .section {
-    padding: 110px 10%;
+    padding: 100px 10%;
     text-align: center;
 }
 
     .section h2 {
-        font-size: 42px;
-        color: #00e5ff;
+        font-size: 38px;
+        color: #A68BCB;
         margin-bottom: 45px;
-        letter-spacing: 5px;
-        font-weight: 900;
+        letter-spacing: 3px;
     }
 
-    .section p {
-        color: #b7b7c8;
-    }
+        .section h2::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 5px;
+            margin: 15px auto 0;
+            background: linear-gradient(90deg, #F5B7D2, #B9DDF5);
+            border-radius: 10px;
+        }
 
-/* セクションごとに背景を変える */
-
-#about {
-    background: #101016;
-}
+/* ========================================
+   スキル
+======================================== */
 
 #skills {
-    background: #08080d;
+    background: #F5F0FF;
 }
-
-#works {
-    background: #101016;
-}
-
-#contact {
-    background: #08080d;
-}
-
-/* =========================
-   スキル
-========================= */
 
 .skill-list {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 20px;
 }
 
 .skill-card {
-    padding: 35px 15px;
-    background: #171720;
-    border: 1px solid #343443;
-    border-radius: 12px;
-    transition: 0.3s;
+    padding: 30px 20px;
+    background: white;
+    border: 2px solid #E8DDF9;
+    border-radius: 18px;
+    font-size: 18px;
     font-weight: bold;
+    color: #8F7BB5;
+    box-shadow: 0 5px 15px #B9A4E522;
+    transition: 0.3s;
 }
-
-    .skill-card:nth-child(1) {
-        border-top: 3px solid #00e5ff;
-    }
-
-    .skill-card:nth-child(2) {
-        border-top: 3px solid #ff4fd8;
-    }
-
-    .skill-card:nth-child(3) {
-        border-top: 3px solid #ffe45c;
-    }
-
-    .skill-card:nth-child(4) {
-        border-top: 3px solid #a879ff;
-    }
 
     .skill-card:hover {
         transform: translateY(-8px);
-        background: #222230;
-        box-shadow: 0 10px 30px rgba(0, 229, 255, 0.12);
+        background: #FFF0F7;
+        border-color: #ECA8CB;
     }
 
-/* =========================
-   制作物
-========================= */
+/* ========================================
+   制作作品
+======================================== */
+
+#works {
+    background: #FFF9FC;
+}
 
 .work-list {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 25px;
 }
 
 .work-card {
-    padding: 35px 20px;
-    min-height: 220px;
-    background: #171720;
-    border: 1px solid #343443;
-    border-radius: 12px;
+    padding: 35px 25px;
+    background: white;
+    border: 2px solid #F7DDEB;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px #D98DB522;
     transition: 0.3s;
-    position: relative;
-    overflow: hidden;
 }
-
-    .work-card:nth-child(1) {
-        border-bottom: 3px solid #00e5ff;
-    }
-
-    .work-card:nth-child(2) {
-        border-bottom: 3px solid #ff4fd8;
-    }
-
-    .work-card:nth-child(3) {
-        border-bottom: 3px solid #ffe45c;
-    }
 
     .work-card:hover {
         transform: translateY(-8px);
-        background: #222230;
-        box-shadow: 0 10px 35px rgba(255, 79, 216, 0.12);
+        border-color: #B9DDF5;
+        box-shadow: 0 12px 25px #B9DDF544;
     }
 
     .work-card h3 {
-        color: #ff4fd8;
-        margin-bottom: 18px;
-        font-size: 23px;
-        letter-spacing: 2px;
-    }
-
-    .work-card:nth-child(1) h3 {
-        color: #00e5ff;
-    }
-
-    .work-card:nth-child(2) h3 {
-        color: #ff4fd8;
-    }
-
-    .work-card:nth-child(3) h3 {
-        color: #ffe45c;
+        color: #D98DB5;
+        font-size: 22px;
+        margin-bottom: 15px;
     }
 
     .work-card p {
-        font-size: 14px;
-        line-height: 1.9;
+        color: #81738E;
     }
 
-/* =========================
+/* ========================================
+   ABOUT / CONTACT
+======================================== */
+
+#about {
+    background: #FFFFFF;
+}
+
+#contact {
+    background: #EAF7FF;
+}
+
+/* ========================================
    フッター
-========================= */
+======================================== */
 
 footer {
-    padding: 35px;
+    padding: 25px;
     text-align: center;
-    background: #101016;
-    border-top: 1px solid #292936;
-    color: #77778b;
-    font-size: 13px;
+    background: #EDE5FF;
+    color: #8972B8;
+    font-size: 14px;
 }
 
-/* =========================
+/* ========================================
    スマートフォン対応
-========================= */
+======================================== */
 
-@media (max-width: 900px) {
-
-    .skill-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .work-list {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 768px) {
+@media (max-width: 700px) {
 
     header {
         flex-direction: column;
-        gap: 20px;
+        gap: 15px;
+        padding: 18px 5%;
     }
+
+        header h1 {
+            font-size: 18px;
+        }
 
     nav {
+        gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
     }
 
+        nav a {
+            font-size: 13px;
+        }
+
     .hero {
-        min-height: 550px;
+        min-height: 500px;
         padding: 80px 7%;
     }
 
-        .hero::after {
-            right: -30px;
-            font-size: 130px;
+        .hero h2 {
+            font-size: 58px;
         }
 
     .section {
@@ -335,38 +273,6 @@ footer {
     }
 
         .section h2 {
-            font-size: 34px;
+            font-size: 30px;
         }
-
-    .skill-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .work-list {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 480px) {
-
-    header h1 {
-        font-size: 19px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    .hero h2 {
-        font-size: 58px;
-    }
-
-    .hero-subtitle {
-        font-size: 11px;
-        letter-spacing: 3px;
-    }
-
-    .skill-list {
-        grid-template-columns: 1fr 1fr;
-    }
 }
