@@ -1,18 +1,22 @@
-﻿<!DOCTYPE html>
+﻿
+<!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>安藤丞之介 | Portfolio Game Programmer</title>
 
-    <link rel="stylesheet" href="/docs/css/style.css">
+    <title>安藤丞之介 | Portfolio</title>
+
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
 
     <!-- ヘッダー -->
-    <header>
-        <h1>安藤丞之介 | PORTFOLIO</h1>
+    <header class="header">
+        <a href="#" class="logo">
+            JOJO<span>PORTFOLIO</span>
+        </a>
 
         <nav>
             <a href="#about">ABOUT</a>
@@ -22,75 +26,218 @@
         </nav>
     </header>
 
-    <!-- メインビジュアル -->
     <main>
+
+        <!-- メインビジュアル -->
         <section class="hero">
-            <p class="hero-subtitle">WELCOME TO MY PORTFOLIO</p>
 
-            <h2>
-                CREATE<br>
-                SOMETHING<br>
-                NEW.
-            </h2>
+            <div class="hero-decoration circle"></div>
+            <div class="hero-decoration star">✦</div>
 
-            <p>日本語テストABC123</p>
+            <div class="hero-content">
+                <p class="hero-tag">WELCOME TO MY PORTFOLIO!</p>
 
-            <a href="#works" class="hero-button">VIEW MY WORKS</a>
+                <h1>
+                    HELLO!<br>
+                    I'M <span>JOJO</span>.
+                </h1>
+
+                <p class="hero-description">
+                    ゲームを作ることが大好きな<br>
+                    ゲームプログラマー志望です！
+                </p>
+
+                <a href="#works" class="hero-button">
+                    VIEW MY WORKS <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-side-text">
+                GAME PROGRAMMER / CREATOR
+            </div>
+
+            <div class="hero-sticker">
+                <span>LET'S</span>
+                <strong>CREATE!</strong>
+                <span>★</span>
+            </div>
+
         </section>
 
-        <!-- 自己紹介 -->
-        <section id="about" class="section">
-            <h2>ABOUT ME</h2>
-            <p>
-                はじめまして。<br>
-                ゲーム制作やプログラミングを学んでいます。<br>
-                これまでに制作した作品や使用技術を紹介します。
-            </p>
+        <!-- ABOUT -->
+        <section id="about" class="section about-section">
+
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <p>WHO AM I?</p>
+                <h2>ABOUT <span>ME</span></h2>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">🎮</div>
+
+                <div class="about-text">
+                    <h3>はじめまして！</h3>
+
+                    <p>
+                        ゲーム制作やプログラミングを学んでいます。<br>
+                        UnityやC#を中心に、ゲームの企画から開発まで
+                        さまざまなことに挑戦しています。
+                    </p>
+
+                    <p>
+                        このポートフォリオでは、これまでに制作した作品や
+                        使用している技術を紹介します！
+                    </p>
+                </div>
+            </div>
+
         </section>
 
-        <!-- スキル -->
-        <section id="skills" class="section">
-            <h2>MY SKILLS</h2>
+        <!-- SKILLS -->
+        <section id="skills" class="section skills-section">
+
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <p>WHAT I CAN DO</p>
+                <h2>MY <span>SKILLS</span></h2>
+            </div>
 
             <div class="skill-list">
-                <div class="skill-card">Unity / C#</div>
-                <div class="skill-card">HTML / CSS</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">Git / GitHub</div>
+
+                <div class="skill-card skill-blue">
+                    <span class="skill-icon">🎮</span>
+                    <h3>Unity / C#</h3>
+                    <p>ゲーム開発・プログラミング</p>
+                </div>
+
+                <div class="skill-card skill-pink">
+                    <span class="skill-icon">🌐</span>
+                    <h3>HTML / CSS</h3>
+                    <p>Webサイト制作</p>
+                </div>
+
+                <div class="skill-card skill-yellow">
+                    <span class="skill-icon">⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>Webプログラミング</p>
+                </div>
+
+                <div class="skill-card skill-purple">
+                    <span class="skill-icon">🚀</span>
+                    <h3>Git / GitHub</h3>
+                    <p>バージョン管理・公開</p>
+                </div>
+
             </div>
+
         </section>
 
-        <!-- 制作物 -->
-        <section id="works" class="section">
-            <h2>MY WORKS</h2>
+        <!-- WORKS -->
+        <section id="works" class="section works-section">
+
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <p>MY CREATIONS</p>
+                <h2>MY <span>WORKS</span></h2>
+            </div>
 
             <div class="work-list">
-                <div class="work-card">
-                    <h3>FPS GAME</h3>
-                    <p>UnityとSteamworksを使用したオンラインFPSゲーム</p>
-                </div>
 
-                <div class="work-card">
-                    <h3>RHYTHM GAME</h3>
-                    <p>Unityで制作したリズムゲーム</p>
-                </div>
+                <article class="work-card work-blue">
+                    <div class="work-image">
+                        <span>🔫</span>
+                        <small>01 / GAME</small>
+                    </div>
 
-                <div class="work-card">
-                    <h3>WEB PORTFOLIO</h3>
-                    <p>HTMLとCSSで制作したポートフォリオサイト</p>
-                </div>
+                    <div class="work-info">
+                        <span class="work-category">ONLINE FPS</span>
+                        <h3>FPS GAME</h3>
+                        <p>
+                            UnityとSteamworksを使用した
+                            オンラインFPSゲーム。
+                        </p>
+                        <div class="work-tags">
+                            <span>Unity</span>
+                            <span>C#</span>
+                            <span>Steamworks</span>
+                            <span>NGO</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card work-pink">
+                    <div class="work-image">
+                        <span>🎵</span>
+                        <small>02 / GAME</small>
+                    </div>
+
+                    <div class="work-info">
+                        <span class="work-category">RHYTHM GAME</span>
+                        <h3>RHYTHM GAME</h3>
+                        <p>
+                            Unityを使用して制作した
+                            オリジナルリズムゲーム。
+                        </p>
+                        <div class="work-tags">
+                            <span>Unity</span>
+                            <span>C#</span>
+                            <span>UI Toolkit</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card work-yellow">
+                    <div class="work-image">
+                        <span>💻</span>
+                        <small>03 / WEB</small>
+                    </div>
+
+                    <div class="work-info">
+                        <span class="work-category">WEB DESIGN</span>
+                        <h3>WEB PORTFOLIO</h3>
+                        <p>
+                            HTMLとCSSを使用して制作した
+                            ポートフォリオサイト。
+                        </p>
+                        <div class="work-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>GitHub Pages</span>
+                        </div>
+                    </div>
+                </article>
+
             </div>
+
         </section>
 
-        <!-- お問い合わせ -->
-        <section id="contact" class="section">
-            <h2>CONTACT</h2>
-            <p>ご覧いただきありがとうございます。</p>
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section">
+
+            <div class="contact-card">
+                <p class="contact-subtitle">THANK YOU FOR VISITING!</p>
+
+                <h2>
+                    LET'S MAKE<br>
+                    SOMETHING <span>FUN!</span>
+                </h2>
+
+                <p>
+                    最後までご覧いただきありがとうございます！
+                </p>
+
+                <div class="contact-decoration">★ ✦ ★</div>
+            </div>
+
         </section>
+
     </main>
 
+    <!-- フッター -->
     <footer>
-        <p>© 2026 PORTFOLIO</p>
+        <p>© 2026 JOJO PORTFOLIO</p>
+        <p>GAME PROGRAMMER / CREATOR</p>
     </footer>
 
 </body>
