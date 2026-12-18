@@ -276,3 +276,100 @@ footer {
             font-size: 30px;
         }
 }
+
+/* ========================================
+   プロフィールカード
+======================================== */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at 85% 20%, #E5F7FF 0, transparent 28%), radial-gradient(circle at 15% 80%, #FFE5F1 0, transparent 30%), linear-gradient(135deg, #FFF9FC, #F5F0FF);
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 3px solid #E8DDF9;
+    border-radius: 28px;
+    box-shadow: 0 12px 35px #B9A4E533;
+}
+
+.profile-label {
+    color: #D98DB5;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    font-size: clamp(32px, 6vw, 52px);
+    color: #8F7BB5;
+    margin-bottom: 30px;
+}
+
+.profile-item {
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+
+    .profile-item:nth-of-type(2) {
+        background: #F5F0FF;
+    }
+
+    .profile-item:nth-of-type(3) {
+        background: #FFF0F5;
+    }
+
+    .profile-item:nth-of-type(4) {
+        background: #EAF7FF;
+    }
+
+    .profile-item > span {
+        display: block;
+        font-size: 13px;
+        font-weight: bold;
+        color: #8972B8;
+        margin-bottom: 5px;
+    }
+
+    .profile-item p {
+        font-weight: bold;
+        color: #51485C;
+    }
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+    .technology-list span {
+        padding: 6px 15px;
+        border-radius: 30px;
+        background: white;
+        color: #81738E;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+.profile-card .hero-button {
+    margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .profile-card {
+        padding: 25px 20px;
+    }
+}
+

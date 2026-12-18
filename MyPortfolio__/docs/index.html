@@ -1,19 +1,25 @@
 ﻿
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>安藤丞之介 | ポートフォリオ</title>
+
+    <title>安藤 丞之介 | ポートフォリオ</title>
 
     <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
 
-    <!-- ヘッダー -->
+    <!-- ========================================
+         ヘッダー
+    ======================================== -->
+
     <header>
-        <h1>安藤丞之介 | ポートフォリオ</h1>
+
+        <h1>安藤 丞之介 | ポートフォリオ</h1>
 
         <nav>
             <a href="#about">自己紹介</a>
@@ -21,83 +27,209 @@
             <a href="#works">制作実績</a>
             <a href="#contact">お問い合わせ</a>
         </nav>
+
     </header>
+
 
     <main>
 
-        <!-- メインビジュアル -->
+        <!-- ========================================
+             メインビジュアル・プロフィール
+        ======================================== -->
+
         <section class="hero">
-            <p class="hero-subtitle">ポートフォリオへようこそ</p>
 
-            <h2>
-                新しいものを<br>
-                創り出す。
-            </h2>
+            <div class="profile-card">
 
-            <p>ゲーム制作やプログラミングに挑戦しています。</p>
+                <p class="profile-label">PORTFOLIO</p>
 
-            <a href="#works" class="hero-button">作品を見る</a>
+                <h2>安藤 丞之介</h2>
+
+                <!-- 専攻 -->
+
+                <div class="profile-item">
+
+                    <span>専攻</span>
+
+                    <p>ゲームプログラミング専攻</p>
+
+                </div>
+
+
+                <!-- 使用技術 -->
+
+                <div class="profile-item">
+
+                    <span>使用技術</span>
+
+                    <div class="technology-list">
+
+                        <span>Unity</span>
+                        <span>C#</span>
+                        <span>Steamworks</span>
+                        <span>Netcode</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 作品一覧へのボタン -->
+
+                <a href="#works" class="hero-button">
+                    作品を見る
+                </a>
+
+            </div>
+
         </section>
 
-        <!-- 自己紹介 -->
+
+        <!-- ========================================
+             自己紹介
+        ======================================== -->
+
         <section id="about" class="section">
-            <h2>私について</h2>
+
+            <h2>自己紹介</h2>
 
             <p>
                 はじめまして。<br>
                 ゲーム制作やプログラミングを学んでいます。<br>
                 これまでに制作した作品や使用技術を紹介します。
             </p>
+
         </section>
 
-        <!-- 使用技術 -->
+
+        <!-- ========================================
+             使用技術
+        ======================================== -->
+
         <section id="skills" class="section">
+
             <h2>使用技術</h2>
 
             <div class="skill-list">
-                <div class="skill-card">Unity / C#</div>
-                <div class="skill-card">HTML / CSS</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">Git / GitHub</div>
+
+                <div class="skill-card">
+                    Unity / C#
+                </div>
+
+                <div class="skill-card">
+                    HTML / CSS
+                </div>
+
+                <div class="skill-card">
+                    JavaScript
+                </div>
+
+                <div class="skill-card">
+                    Git / GitHub
+                </div>
+
+                <div class="skill-card">
+                    Steamworks
+                </div>
+
+                <div class="skill-card">
+                    Netcode for GameObjects
+                </div>
+
             </div>
+
         </section>
 
-        <!-- 制作実績 -->
+
+        <!-- ========================================
+             制作実績
+        ======================================== -->
+
         <section id="works" class="section">
+
             <h2>制作実績</h2>
 
             <div class="work-list">
 
+
+                <!-- オンラインFPSゲーム -->
+
                 <div class="work-card">
+
                     <h3>オンラインFPSゲーム</h3>
-                    <p>UnityとSteamworksを使用したオンラインFPSゲーム</p>
+
+                    <p>
+                        UnityとSteamworksを使用した
+                        オンラインFPSゲーム。
+                        Netcode for GameObjectsを利用した
+                        マルチプレイ機能を実装。
+                    </p>
+
                 </div>
 
+
+                <!-- リズムゲーム -->
+
                 <div class="work-card">
+
                     <h3>リズムゲーム</h3>
-                    <p>Unityで制作したリズムゲーム</p>
+
+                    <p>
+                        Unityで制作したリズムゲーム。
+                        譜面データを使用したノーツの生成や
+                        判定システムなどを実装。
+                    </p>
+
                 </div>
 
+
+                <!-- Webポートフォリオ -->
+
                 <div class="work-card">
+
                     <h3>Webポートフォリオ</h3>
-                    <p>HTMLとCSSで制作したポートフォリオサイト</p>
+
+                    <p>
+                        HTMLとCSSを使用して制作した
+                        ポートフォリオサイト。
+                        GitHub Pagesで公開。
+                    </p>
+
                 </div>
+
 
             </div>
+
         </section>
 
-        <!-- お問い合わせ -->
+
+        <!-- ========================================
+             お問い合わせ
+        ======================================== -->
+
         <section id="contact" class="section">
+
             <h2>お問い合わせ</h2>
-            <p>ご覧いただきありがとうございます。</p>
+
+            <p>
+                ご覧いただきありがとうございます。
+            </p>
+
         </section>
 
     </main>
 
-    <!-- フッター -->
+
+    <!-- ========================================
+         フッター
+    ======================================== -->
+
     <footer>
-        <p>© 2026 ポートフォリオ</p>
+
+        <p>© 2026 安藤 丞之介</p>
+
     </footer>
 
 </body>
+
 </html>
