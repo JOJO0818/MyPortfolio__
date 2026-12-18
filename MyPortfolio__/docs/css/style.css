@@ -1,6 +1,6 @@
-
+Ôªø
 /* =========================
-   äÓñ{ê›íË
+   Âü∫Êú¨Ë®≠ÂÆö
 ========================= */
 
 * {
@@ -14,14 +14,19 @@ html {
 }
 
 body {
-    background: #0b1020;
-    color: white;
+    background: #08080d;
+    color: #ffffff;
     font-family: Arial, "Noto Sans JP", sans-serif;
     line-height: 1.7;
 }
 
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
 /* =========================
-   ÉwÉbÉ_Å[
+   „Éò„ÉÉ„ÉÄ„Éº
 ========================= */
 
 header {
@@ -29,15 +34,19 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    background: #11182b;
-    border-bottom: 1px solid #26324a;
+    background: #101016;
+    border-bottom: 1px solid #292936;
 }
 
     header h1 {
         font-size: 24px;
         letter-spacing: 3px;
-        color: #55aaff;
+        color: #ffffff;
     }
+
+        header h1::first-letter {
+            color: #ff4fd8;
+        }
 
 nav {
     display: flex;
@@ -45,33 +54,48 @@ nav {
 }
 
     nav a {
-        color: white;
-        text-decoration: none;
+        color: #b7b7c8;
         font-size: 14px;
+        font-weight: bold;
         transition: 0.3s;
     }
 
         nav a:hover {
-            color: #55aaff;
+            color: #ff4fd8;
         }
 
 /* =========================
-   ÉÅÉCÉìÉrÉWÉÖÉAÉã
+   „É°„Ç§„É≥„Éì„Ç∏„É•„Ç¢„É´
 ========================= */
 
 .hero {
-    min-height: 650px;
+    min-height: 680px;
     padding: 120px 10%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    background: radial-gradient(circle at 80% 30%, #183b69 0%, transparent 35%), linear-gradient(135deg, #0b1020, #111c35);
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 80% 30%, #352052 0%, transparent 35%), radial-gradient(circle at 15% 90%, #102c42 0%, transparent 35%), #08080d;
 }
 
+    .hero::after {
+        content: "‚òÖ";
+        position: absolute;
+        right: 12%;
+        top: 15%;
+        font-size: 200px;
+        color: #ff4fd8;
+        opacity: 0.08;
+        transform: rotate(15deg);
+    }
+
 .hero-subtitle {
-    color: #55aaff;
+    color: #00e5ff;
     letter-spacing: 5px;
+    font-size: 14px;
+    font-weight: bold;
     margin-bottom: 20px;
 }
 
@@ -80,50 +104,79 @@ nav {
     line-height: 1.05;
     letter-spacing: 5px;
     margin-bottom: 25px;
+    font-weight: 900;
+    text-shadow: 5px 5px 0 rgba(255, 79, 216, 0.15);
 }
 
+    .hero h2::first-line {
+        color: #ffffff;
+    }
+
 .hero p {
-    color: #bdc9dc;
+    color: #b7b7c8;
 }
 
 .hero-button {
     display: inline-block;
     margin-top: 35px;
-    padding: 14px 35px;
-    background: #1685ed;
-    color: white;
-    text-decoration: none;
+    padding: 15px 38px;
+    background: #ff4fd8;
+    color: #08080d;
+    font-weight: bold;
+    border: 2px solid #ff4fd8;
     border-radius: 5px;
     transition: 0.3s;
+    box-shadow: 0 0 20px rgba(255, 79, 216, 0.25);
 }
 
     .hero-button:hover {
-        background: #55aaff;
-        transform: translateY(-3px);
+        background: transparent;
+        color: #ff4fd8;
+        transform: translateY(-5px);
+        box-shadow: 0 0 30px rgba(255, 79, 216, 0.4);
     }
 
 /* =========================
-   ã§í ÉZÉNÉVÉáÉì
+   ÂÖ±ÈÄö„Çª„ÇØ„Ç∑„Éß„É≥
 ========================= */
 
 .section {
-    padding: 100px 10%;
+    padding: 110px 10%;
     text-align: center;
 }
 
     .section h2 {
-        font-size: 38px;
-        color: #55aaff;
-        margin-bottom: 40px;
-        letter-spacing: 4px;
+        font-size: 42px;
+        color: #00e5ff;
+        margin-bottom: 45px;
+        letter-spacing: 5px;
+        font-weight: 900;
     }
 
     .section p {
-        color: #bdc9dc;
+        color: #b7b7c8;
     }
 
+/* „Çª„ÇØ„Ç∑„Éß„É≥„Åî„Å®„Å´ËÉåÊôØ„ÇíÂ§â„Åà„Çã */
+
+#about {
+    background: #101016;
+}
+
+#skills {
+    background: #08080d;
+}
+
+#works {
+    background: #101016;
+}
+
+#contact {
+    background: #08080d;
+}
+
 /* =========================
-   ÉXÉLÉã
+   „Çπ„Ç≠„É´
 ========================= */
 
 .skill-list {
@@ -133,20 +186,38 @@ nav {
 }
 
 .skill-card {
-    padding: 30px 15px;
-    background: #17243b;
-    border: 1px solid #29466a;
-    border-radius: 10px;
+    padding: 35px 15px;
+    background: #171720;
+    border: 1px solid #343443;
+    border-radius: 12px;
     transition: 0.3s;
+    font-weight: bold;
 }
 
+    .skill-card:nth-child(1) {
+        border-top: 3px solid #00e5ff;
+    }
+
+    .skill-card:nth-child(2) {
+        border-top: 3px solid #ff4fd8;
+    }
+
+    .skill-card:nth-child(3) {
+        border-top: 3px solid #ffe45c;
+    }
+
+    .skill-card:nth-child(4) {
+        border-top: 3px solid #a879ff;
+    }
+
     .skill-card:hover {
-        transform: translateY(-5px);
-        border-color: #55aaff;
+        transform: translateY(-8px);
+        background: #222230;
+        box-shadow: 0 10px 30px rgba(0, 229, 255, 0.12);
     }
 
 /* =========================
-   êßçÏï®
+   Âà∂‰ΩúÁâ©
 ========================= */
 
 .work-list {
@@ -157,42 +228,84 @@ nav {
 
 .work-card {
     padding: 35px 20px;
-    min-height: 190px;
-    background: #17243b;
-    border: 1px solid #29466a;
-    border-radius: 10px;
+    min-height: 220px;
+    background: #171720;
+    border: 1px solid #343443;
+    border-radius: 12px;
     transition: 0.3s;
+    position: relative;
+    overflow: hidden;
 }
 
+    .work-card:nth-child(1) {
+        border-bottom: 3px solid #00e5ff;
+    }
+
+    .work-card:nth-child(2) {
+        border-bottom: 3px solid #ff4fd8;
+    }
+
+    .work-card:nth-child(3) {
+        border-bottom: 3px solid #ffe45c;
+    }
+
     .work-card:hover {
-        transform: translateY(-5px);
-        border-color: #55aaff;
+        transform: translateY(-8px);
+        background: #222230;
+        box-shadow: 0 10px 35px rgba(255, 79, 216, 0.12);
     }
 
     .work-card h3 {
-        color: #55aaff;
-        margin-bottom: 15px;
+        color: #ff4fd8;
+        margin-bottom: 18px;
+        font-size: 23px;
+        letter-spacing: 2px;
+    }
+
+    .work-card:nth-child(1) h3 {
+        color: #00e5ff;
+    }
+
+    .work-card:nth-child(2) h3 {
+        color: #ff4fd8;
+    }
+
+    .work-card:nth-child(3) h3 {
+        color: #ffe45c;
     }
 
     .work-card p {
         font-size: 14px;
+        line-height: 1.9;
     }
 
 /* =========================
-   ÉtÉbÉ^Å[
+   „Éï„ÉÉ„Çø„Éº
 ========================= */
 
 footer {
-    padding: 30px;
+    padding: 35px;
     text-align: center;
-    background: #11182b;
-    border-top: 1px solid #26324a;
-    color: #8796ae;
+    background: #101016;
+    border-top: 1px solid #292936;
+    color: #77778b;
+    font-size: 13px;
 }
 
 /* =========================
-   ÉXÉ}Å[ÉgÉtÉHÉìëŒâû
+   „Çπ„Éû„Éº„Éà„Éï„Ç©„É≥ÂØæÂøú
 ========================= */
+
+@media (max-width: 900px) {
+
+    .skill-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .work-list {
+        grid-template-columns: 1fr;
+    }
+}
 
 @media (max-width: 768px) {
 
@@ -212,9 +325,18 @@ footer {
         padding: 80px 7%;
     }
 
+        .hero::after {
+            right: -30px;
+            font-size: 130px;
+        }
+
     .section {
-        padding: 70px 7%;
+        padding: 75px 7%;
     }
+
+        .section h2 {
+            font-size: 34px;
+        }
 
     .skill-list {
         grid-template-columns: repeat(2, 1fr);
@@ -222,5 +344,29 @@ footer {
 
     .work-list {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 19px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero h2 {
+        font-size: 58px;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .skill-list {
+        grid-template-columns: 1fr 1fr;
     }
 }
