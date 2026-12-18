@@ -1,0 +1,45 @@
+
+name: Publish static portfolio
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+
+    steps:
+      # GitHubリポジトリを取得
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # GitHub Pagesの設定
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      # HTML・CSSファイルをアップロード
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: MyPortfolio__/docs
+
+      # GitHub Pagesへ公開
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
