@@ -35,6 +35,7 @@ header {
     z-index: 100;
     border-bottom: 2px solid #D9ECFA;
     backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
     header h1 {
@@ -74,29 +75,83 @@ nav {
     overflow: hidden;
 }
 
-.hero-subtitle {
+/* ========================================
+   プロフィールカード
+======================================== */
+
+.profile-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 3px solid #D5E7F8;
+    border-radius: 28px;
+    box-shadow: 0 12px 35px #91BDE533;
+}
+
+.profile-label {
     color: #75A9D1;
     font-weight: bold;
     letter-spacing: 4px;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
-.hero h2 {
-    font-size: clamp(55px, 9vw, 110px);
-    line-height: 0.95;
+.profile-card h2 {
+    font-size: clamp(32px, 6vw, 52px);
     color: #729BC2;
-    letter-spacing: 3px;
     margin-bottom: 30px;
 }
 
-.hero > p:not(.hero-subtitle) {
-    font-size: 18px;
-    margin-bottom: 30px;
+.profile-item {
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
 }
+
+    .profile-item:nth-of-type(2) {
+        background: #EDF5FF;
+    }
+
+    .profile-item:nth-of-type(3) {
+        background: #E5F4FF;
+    }
+
+    .profile-item > span {
+        display: block;
+        font-size: 13px;
+        font-weight: bold;
+        color: #668BB5;
+        margin-bottom: 5px;
+    }
+
+    .profile-item p {
+        font-weight: bold;
+        color: #43566B;
+    }
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+    .technology-list span {
+        padding: 6px 15px;
+        border-radius: 30px;
+        background: white;
+        color: #66849F;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+/* ========================================
+   メインビジュアルボタン
+======================================== */
 
 .hero-button {
     display: inline-block;
     padding: 14px 35px;
+    margin-top: 15px;
     background: #91C5E8;
     color: white;
     text-decoration: none;
@@ -137,6 +192,14 @@ nav {
             background: linear-gradient(90deg, #A9DDF5, #AFC9F2);
             border-radius: 10px;
         }
+
+/* ========================================
+   自己紹介
+======================================== */
+
+#about {
+    background: #FFFFFF;
+}
 
 /* ========================================
    スキル
@@ -207,15 +270,35 @@ nav {
 
     .work-card p {
         color: #66849F;
+        text-align: left;
     }
 
 /* ========================================
-   ABOUT / CONTACT
+   作品紹介動画
 ======================================== */
 
-#about {
-    background: #FFFFFF;
+.work-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 20px 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #DDEBFA;
+    border: 2px solid #D5E7F8;
+    box-shadow: 0 5px 15px #91BDE522;
 }
+
+    .work-video video {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: contain;
+        background: #DDEBFA;
+    }
+
+/* ========================================
+   お問い合わせ
+======================================== */
 
 #contact {
     background: #E5F4FF;
@@ -231,83 +314,6 @@ footer {
     background: #DDEBFA;
     color: #668BB5;
     font-size: 14px;
-}
-
-/* ========================================
-   プロフィールカード
-======================================== */
-
-.profile-card {
-    width: 100%;
-    max-width: 650px;
-    padding: 45px;
-    background: rgba(255, 255, 255, 0.9);
-    border: 3px solid #D5E7F8;
-    border-radius: 28px;
-    box-shadow: 0 12px 35px #91BDE533;
-}
-
-.profile-label {
-    color: #75A9D1;
-    font-weight: bold;
-    letter-spacing: 4px;
-    margin-bottom: 15px;
-}
-
-.profile-card h2 {
-    font-size: clamp(32px, 6vw, 52px);
-    color: #729BC2;
-    margin-bottom: 30px;
-}
-
-.profile-item {
-    padding: 18px 20px;
-    margin-bottom: 15px;
-    border-radius: 15px;
-}
-
-    .profile-item:nth-of-type(2) {
-        background: #EDF5FF;
-    }
-
-    .profile-item:nth-of-type(3) {
-        background: #E5F4FF;
-    }
-
-    .profile-item:nth-of-type(4) {
-        background: #EAF7FA;
-    }
-
-    .profile-item > span {
-        display: block;
-        font-size: 13px;
-        font-weight: bold;
-        color: #668BB5;
-        margin-bottom: 5px;
-    }
-
-    .profile-item p {
-        font-weight: bold;
-        color: #43566B;
-    }
-
-.technology-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-    .technology-list span {
-        padding: 6px 15px;
-        border-radius: 30px;
-        background: white;
-        color: #66849F;
-        font-size: 14px;
-        font-weight: bold;
-    }
-
-.profile-card .hero-button {
-    margin-top: 15px;
 }
 
 /* ========================================
@@ -374,10 +380,6 @@ body::after {
         padding: 50px 6%;
     }
 
-        .hero h2 {
-            font-size: 58px;
-        }
-
     .profile-card {
         padding: 25px 20px;
     }
@@ -389,6 +391,10 @@ body::after {
         .section h2 {
             font-size: 30px;
         }
+
+    .work-video {
+        margin: 15px 0;
+    }
 }
 
 ```
