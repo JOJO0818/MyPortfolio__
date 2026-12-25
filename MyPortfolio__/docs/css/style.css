@@ -279,10 +279,11 @@ nav {
 
 .work-video {
     width: 100%;
+    max-width: 320px;
     aspect-ratio: 16 / 9;
-    margin: 20px 0;
+    margin: 15px auto 20px;
     overflow: hidden;
-    border-radius: 14px;
+    border-radius: 12px;
     background: #DDEBFA;
     border: 2px solid #D5E7F8;
     box-shadow: 0 5px 15px #91BDE522;
